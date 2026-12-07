@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087c91"><title>Casos con decisiones · Ética en las TIC</title><link rel="stylesheet" href="retos.css"><link rel="stylesheet" href="retos-polish.css"></head>
+<body>
+  <header class="topbar"><a class="back-link" href="index.html">← Actividades</a><a class="wordmark" href="index.html">ÉTICA <b>EN JUEGO</b></a><span class="top-note">RETOS DE DECISIÓN</span></header>
+  <main class="challenge-app">
+    <section class="challenge-screen setup-screen" id="setupScreen">
+      <p class="eyebrow">CASOS INTERACTIVOS</p><h1>¿Qué harías?</h1><p class="setup-copy">Lee cada situación, elige una acción y descubre sus efectos éticos y legales.</p>
+      <div class="case-showcase" aria-hidden="true"><article><span>⚖</span><b>ÉTICA</b><small>Piensa en el impacto</small></article><article><span>◎</span><b>PRIVACIDAD</b><small>Cuida los datos</small></article><article><span>✦</span><b>DECISIONES</b><small>Elige con criterio</small></article></div>
+      <div class="setup-grid">
+        <section class="setup-panel"><h2>1. Elige jugadores</h2><div class="segmented" role="group" aria-label="Modo de juego"><button class="segment active" data-player-mode="solo">Solitario</button><button class="segment" data-player-mode="duo">Dúo</button></div><p class="microcopy" id="playerHint">Juega a tu ritmo y consigue la mayor puntuación.</p></section>
+        <section class="setup-panel"><h2>2. Elige la ruta</h2><div class="length-options" role="group" aria-label="Cantidad de retos"><button class="length-option active" data-length="4"><b>4</b><span>retos</span></button><button class="length-option" data-length="6"><b>6</b><span>retos</span></button><button class="length-option" data-length="8"><b>8</b><span>retos</span></button></div><p class="microcopy">Se mezclan casos de distintos temas.</p></section>
+      </div>
+      <div class="case-preview"><span>01</span><div><b>CASO DE EJEMPLO</b><p>Un sistema automatizado rechaza más solicitudes de un grupo que de otro. ¿Qué haces?</p></div><span class="preview-mark">?</span></div>
+      <button class="big-button" id="startCases">Empezar retos <span>→</span></button>
+    </section>
+    <section class="challenge-screen play-screen" id="playScreen" hidden>
+      <div class="play-meta"><span id="roundLabel">RETO 1 DE 4</span><span class="topic-badge" id="themeLabel">ÉTICA DIGITAL</span><span class="streak-badge" id="streakBadge">RACHA ×0 · MEJOR ×0</span><span class="case-clock" id="caseClock">00:00</span></div><div class="progress-track"><span id="progressFill"></span></div>
+      <article class="scenario-card"><span class="scenario-number" id="scenarioNumber">01</span><p class="scenario-tag" id="scenarioTag"></p><h1 id="scenarioTitle"></h1><p class="scenario-text" id="scenarioText"></p></article>
+      <section class="answer-area"><div class="answer-heading"><h2>¿Qué harías?</h2><p id="turnHint"></p></div><div class="answer-options" id="answerOptions"></div></section>
+      <aside class="answer-feedback" id="answerFeedback" hidden aria-live="polite"><div class="feedback-top"><span id="feedbackMark">✓</span><div><b id="feedbackTitle"></b><span id="feedbackScore"></span></div></div><p id="feedbackText"></p><button class="big-button next-button" id="nextCase">Siguiente caso <span>→</span></button></aside>
+    </section>
+    <section class="challenge-screen finish-screen" id="finishScreen" hidden>
+      <p class="eyebrow">RUTA COMPLETADA</p><span class="finish-badge">✓</span><h1 id="finishTitle">¡Buen análisis!</h1><p id="finishCopy"></p><div class="final-score" id="finalScore"></div><div class="review-list" id="reviewList"></div><button class="big-button" id="playAgain">Jugar otra ruta <span>↻</span></button>
+    </section>
+  </main>
+  <script src="retos.js"></script>
+</body></html>

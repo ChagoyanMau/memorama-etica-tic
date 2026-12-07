@@ -1,0 +1,9 @@
+{
+  "name": "memorama-etica-tic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Memorama y retos educativos de ética en las TIC",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
